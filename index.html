@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DreamHome - Real Estate Listing Platform</title>
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Skip link for accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header & Navbar -->
+  <header class="header">
+    <div class="container navbar">
+      <a href="#" class="logo">DreamHome</a>
+
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="#properties">Properties</a></li>
+          <li><a href="#agents">Agents</a></li>
+          <li><a href="#why-us">Why Us</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- Hero Banner -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Find Your Home</h1>
+        <p>Discover the best properties for sale and rent</p>
+        <a href="#properties" class="btn">Browse Properties</a>
+      </div>
+    </section>
+
+    <!-- Search Filter Bar -->
+    <section class="search-section" aria-label="Property Search">
+      <div class="container">
+        <form class="search-box" action="#properties">
+          <div class="input-box">
+            <label for="location">Location</label>
+            <input type="text" id="location" name="location" placeholder="Enter city or area" />
+          </div>
+
+          <div class="input-box">
+            <label for="price">Price</label>
+            <select id="price" name="price">
+              <option value="">Any Price</option>
+              <option value="low">Under $200,000</option>
+              <option value="mid">$200,000 - $500,000</option>
+              <option value="high">$500,000+</option>
+            </select>
+          </div>
+
+          <div class="input-box">
+            <label for="bedrooms">Bedrooms</label>
+            <select id="bedrooms" name="bedrooms">
+              <option value="">Any</option>
+              <option value="1">1 Bedroom</option>
+              <option value="2">2 Bedrooms</option>
+              <option value="3">3 Bedrooms</option>
+              <option value="4">4+ Bedrooms</option>
+            </select>
+          </div>
+
+          <div class="input-box">
+            <label for="type">Type</label>
+            <select id="type" name="type">
+              <option value="">All Types</option>
+              <option value="house">House</option>
+              <option value="apartment">Apartment</option>
+              <option value="villa">Villa</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn search-btn">Search</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Latest Properties + Sidebar Filters -->
+    <section id="properties" class="section">
+      <div class="container">
+        <h2 class="section-title">Latest Properties</h2>
+
+        <div class="properties-wrapper">
+          <!-- Filter Sidebar -->
+          <aside class="sidebar" aria-label="Filter Properties">
+            <h3>Filters</h3>
+
+            <div class="filter-block">
+              <h4>Status</h4>
+              <label><input type="checkbox" checked /> For Sale</label>
+              <label><input type="checkbox" checked /> For Rent</label>
+            </div>
+
+            <div class="filter-block">
+              <h4>Property Type</h4>
+              <label><input type="checkbox" checked /> Houses</label>
+              <label><input type="checkbox" /> Apartments</label>
+              <label><input type="checkbox" /> Villas</label>
+              <label><input type="checkbox" /> Commercial</label>
+            </div>
+
+            <div class="filter-block">
+              <h4>Features</h4>
+              <label><input type="checkbox" /> Parking</label>
+              <label><input type="checkbox" /> Garden</label>
+              <label><input type="checkbox" /> Swimming Pool</label>
+              <label><input type="checkbox" /> Security</label>
+            </div>
+
+            <a href="#properties" class="btn full-btn">Apply Filters</a>
+          </aside>
+
+          <!-- Property Cards Grid -->
+          <div class="property-grid">
+            <!-- Card 1 -->
+            <article class="card">
+              <div class="card-img">
+                <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80" alt="Modern Luxury Villa with front lawn" />
+                <span class="tag sale">For Sale</span>
+              </div>
+              <div class="card-content">
+                <p class="price">$450,000</p>
+                <h3>Sunset Luxury Villa</h3>
+                <p class="address">Beverly Hills, CA</p>
+                <ul class="details">
+                  <li>4 Beds</li>
+                  <li>3 Baths</li>
+                  <li>2,800 sqft</li>
+                </ul>
+                <a href="#contact" class="link-btn">View Details &rarr;</a>
+              </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="card">
+              <div class="card-img">
+                <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80" alt="White contemporary family house" />
+                <span class="tag sale">For Sale</span>
+              </div>
+              <div class="card-content">
+                <p class="price">$320,000</p>
+                <h3>Greenview Family Home</h3>
+                <p class="address">Austin, TX</p>
+                <ul class="details">
+                  <li>3 Beds</li>
+                  <li>2 Baths</li>
+                  <li>1,950 sqft</li>
+                </ul>
+                <a href="#contact" class="link-btn">View Details &rarr;</a>
+              </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="card">
+              <div class="card-img">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt="Suburban house with wooden patio" />
+                <span class="tag rent">For Rent</span>
+              </div>
+              <div class="card-content">
+                <p class="price">$2,100 / mo</p>
+                <h3>Oakwood Duplex</h3>
+                <p class="address">Seattle, WA</p>
+                <ul class="details">
+                  <li>2 Beds</li>
+                  <li>2 Baths</li>
+                  <li>1,400 sqft</li>
+                </ul>
+                <a href="#contact" class="link-btn">View Details &rarr;</a>
+              </div>
+            </article>
+
+            <!-- Card 4 -->
+            <article class="card">
+              <div class="card-img">
+                <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" alt="Spacious apartment living area" />
+                <span class="tag sale">For Sale</span>
+              </div>
+              <div class="card-content">
+                <p class="price">$540,000</p>
+                <h3>Skyline Penthouse</h3>
+                <p class="address">Miami, FL</p>
+                <ul class="details">
+                  <li>4 Beds</li>
+                  <li>4 Baths</li>
+                  <li>3,100 sqft</li>
+                </ul>
+                <a href="#contact" class="link-btn">View Details &rarr;</a>
+              </div>
+            </article>
+
+            <!-- Card 5 -->
+            <article class="card">
+              <div class="card-img">
+                <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=800&q=80" alt="Cozy two-story house with porch" />
+                <span class="tag rent">For Rent</span>
+              </div>
+              <div class="card-content">
+                <p class="price">$1,750 / mo</p>
+                <h3>Maple Street Cottage</h3>
+                <p class="address">Denver, CO</p>
+                <ul class="details">
+                  <li>3 Beds</li>
+                  <li>2 Baths</li>
+                  <li>1,650 sqft</li>
+                </ul>
+                <a href="#contact" class="link-btn">View Details &rarr;</a>
+              </div>
+            </article>
+
+            <!-- Card 6 -->
+            <article class="card">
+              <div class="card-img">
+                <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=800&q=80" alt="Modern city apartment exterior" />
+                <span class="tag sale">For Sale</span>
+              </div>
+              <div class="card-content">
+                <p class="price">$275,000</p>
+                <h3>City Center Apartment</h3>
+                <p class="address">Chicago, IL</p>
+                <ul class="details">
+                  <li>2 Beds</li>
+                  <li>1 Bath</li>
+                  <li>1,150 sqft</li>
+                </ul>
+                <a href="#contact" class="link-btn">View Details &rarr;</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Agents -->
+    <section id="agents" class="section bg-light">
+      <div class="container">
+        <h2 class="section-title">Featured Agents</h2>
+
+        <div class="agents-grid">
+          <article class="agent-card">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=300&q=80" alt="John Carter - Senior Agent" />
+            <h3>John Carter</h3>
+            <p class="role">Senior Agent</p>
+            <p>10+ years of experience in luxury properties.</p>
+          </article>
+
+          <article class="agent-card">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=300&q=80" alt="Emily Stone - Property Specialist" />
+            <h3>Emily Stone</h3>
+            <p class="role">Property Specialist</p>
+            <p>Expert in family homes and apartments.</p>
+          </article>
+
+          <article class="agent-card">
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=300&q=80" alt="Michael Lee - Commercial Expert" />
+            <h3>Michael Lee</h3>
+            <p class="role">Commercial Expert</p>
+            <p>Specialist in commercial and investment properties.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="why-us" class="section">
+      <div class="container">
+        <h2 class="section-title">Why Choose Us</h2>
+
+        <div class="why-grid">
+          <article class="why-card">
+            <div class="icon" aria-hidden="true">🏆</div>
+            <h3>Trusted Experts</h3>
+            <p>Our agents are certified and highly experienced.</p>
+          </article>
+
+          <article class="why-card">
+            <div class="icon" aria-hidden="true">💬</div>
+            <h3>24/7 Support</h3>
+            <p>We are always available to assist you.</p>
+          </article>
+
+          <article class="why-card">
+            <div class="icon" aria-hidden="true">🔍</div>
+            <h3>Wide Selection</h3>
+            <p>Find properties that match your needs and budget.</p>
+          </article>
+
+          <article class="why-card">
+            <div class="icon" aria-hidden="true">💰</div>
+            <h3>Best Deals</h3>
+            <p>Get the best prices and exclusive offers.</p>
+          </article>
+        </div>
+      </div>
+
+      <!-- Stats Strip -->
+      <div class="stats-bar">
+        <div class="container stats-grid">
+          <div>
+            <h3>1,200+</h3>
+            <p>Properties Sold</p>
+          </div>
+          <div>
+            <h3>350</h3>
+            <p>Happy Clients</p>
+          </div>
+          <div>
+            <h3>15</h3>
+            <p>Years Experience</p>
+          </div>
+          <div>
+            <h3>30</h3>
+            <p>Expert Agents</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Latest Blog Posts -->
+    <section id="blog" class="section bg-light">
+      <div class="container">
+        <h2 class="section-title">Latest Blog Posts</h2>
+
+        <div class="blog-grid">
+          <article class="blog-card">
+            <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=800&q=80" alt="House keys on a wooden table" />
+            <div class="blog-body">
+              <h3>Tips for First-Time Home Buyers</h3>
+              <p>Important things to check before buying your very first house or apartment.</p>
+              <a href="#contact" class="link-btn">Read More &rarr;</a>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80" alt="Modern bright living room interior" />
+            <div class="blog-body">
+              <h3>Simple Interior Ideas for Modern Homes</h3>
+              <p>Easy ways to make your living space look brighter, cleaner, and more spacious.</p>
+              <a href="#contact" class="link-btn">Read More &rarr;</a>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80" alt="Commercial glass office buildings" />
+            <div class="blog-body">
+              <h3>How to Choose a Good Location</h3>
+              <p>Why neighborhood facilities, schools, and transport matter for long-term value.</p>
+              <a href="#contact" class="link-btn">Read More &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Inquiry Form -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div class="contact-text">
+          <h2>Contact Us</h2>
+          <p>Interested in a property or want to schedule a visit? Send us a message and our team will contact you soon.</p>
+          <ul class="contact-list">
+            <li><strong>Address:</strong> 120 Main Street, Suite 300</li>
+            <li><strong>Phone:</strong> +1 (555) 234-5678</li>
+            <li><strong>Email:</strong> info@dreamhome.com</li>
+          </ul>
+        </div>
+
+        <form class="contact-form" action="#" method="post">
+          <div class="form-group">
+            <label for="name">Your Name *</label>
+            <input type="text" id="name" name="name" placeholder="Enter your full name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number *</label>
+            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" rows="4" placeholder="Which property are you interested in?" required></textarea>
+          </div>
+
+          <button type="submit" class="btn full-btn">Send Inquiry</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <h3 class="footer-brand">DreamHome</h3>
+        <p>Helping you find the right place to call home.</p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#properties">Properties</a></li>
+          <li><a href="#agents">Agents</a></li>
+          <li><a href="#why-us">Why Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Follow Us</h4>
+        <div class="socials">
+          <!-- Facebook SVG -->
+          <a href="#" aria-label="Facebook">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+            </svg>
+          </a>
+          <!-- Twitter/X SVG -->
+          <a href="#" aria-label="Twitter">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+            </svg>
+          </a>
+          <!-- Instagram SVG -->
+          <a href="#" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="copyright">
+      <p>&copy; 2026 DreamHome. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
